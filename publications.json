@@ -1,0 +1,113 @@
+[
+  {
+    "title": "SSR3D-LLM: Structured Spatial Reasoning via Latent Steps for Fine-Grained Grounding in Unified 3D-LLMs",
+    "authors": "Jiawei Li, Ziyi Liu*, Weijie Shi, Long Chen, Jiajie Xu, Xiaofang Zhou",
+    "venue": "NeurIPS 2026",
+    "category": "AI",
+    "url": "https://arxiv.org/abs/2605.28490"
+  },
+  {
+    "title": "ReEx-SQL: Reasoning with Execution-Aware Reinforcement Learning for Text-to-SQL",
+    "authors": "Yaxun Dai, Wenxuan Xie, Xialie Zhuang, Tianyu Yang, Ziyi Liu*, Haiqin Yang, Yiying Yang, Yuhang Zhao, Pingfu Chao, Wenhao Jiang",
+    "venue": "ACL 2026 · Long Papers, 824–847",
+    "category": "AI",
+    "url": "https://aclanthology.org/2026.acl-long.35/"
+  },
+  {
+    "title": "TIV: Thought Injection via Vectors for Efficient Reasoning in Large Reasoning Models",
+    "authors": "Yi Cao, Weijie Shi*, Wei-Jie Xu, Yucheng Shen, Yue Cui, Hanghui Guo, Shimin Di, Ziyi Liu*, Jiaming Li, Alexander Zhou, Jia Zhu*, Jiajie Xu*",
+    "venue": "AAAI 2026 · Co-corresponding author",
+    "category": "AI",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40264"
+  },
+  {
+    "title": "Active Multi-source Domain Adaptation for Multimodal Fake News Detection",
+    "authors": "Yanping Chen, Weijie Shi, Mengze Li, Yue Cui, Jiaming Li, Ruiyuan Zhang, Hao Chen, Hanghui Guo, Shimin Di, Ziyi Liu, Jia Zhu, Jiajie Xu*",
+    "venue": "AAAI 2026",
+    "category": "Multimodal",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39125"
+  },
+  {
+    "title": "Head-wise Modality Specialization within MLLMs for Robust Fake News Detection under Missing Modality",
+    "authors": "Kai Qian, Weijie Shi, Jiaqi Wang, Mengze Li, Hao Chen, Yue Cui, Hanghui Guo, Ziyi Liu, Jia Zhu, Jiajie Xu",
+    "venue": "arXiv:2604.09711 · 2026",
+    "category": "Multimodal",
+    "url": "https://arxiv.org/abs/2604.09711"
+  },
+  {
+    "title": "TRACE: A Unified and Lightweight Data Engine for Multi-Modal Discrete Spatiotemporal Data",
+    "authors": "Ziyi Liu, Wenli Sun, Yuchen Jia, Jiajia Li, Chrysanthi Kosyfaki, Zhoujin Tian, Jiajie Xu, Lei Li*, Xiaofang Zhou",
+    "venue": "Submitted to IEEE TKDE · 2026",
+    "category": "Data"
+  },
+  {
+    "title": "A Universal Scheme for Partitioned Dynamic Shortest Path Index",
+    "authors": "Mengxuan Zhang, Xinjie Zhou, Lei Li, Ziyi Liu, Goce Trajcevski, Yan Huang, Xiaofang Zhou",
+    "venue": "TKDE 2026",
+    "category": "Data",
+    "url": "https://arxiv.org/abs/2310.08213"
+  },
+  {
+    "title": "Hypergraph-Structured Variational Inference for Next-Basket Recommendation",
+    "authors": "Wen Yang, Ziyi Liu*, Rui Zhou, Lu Chen, Jiaxin Li, Chengfei Liu, Jiajie Xu",
+    "venue": "TKDE 2026",
+    "category": "Data",
+    "url": "https://doi.org/10.1109/TKDE.2026.3720221"
+  },
+  {
+    "title": "Efficient Time-Dependent Shortest Path Finding on Cargo Network",
+    "authors": "Elton Chun-Chai Li, Ziyi Liu*, Ruiyuan Zhang, Sean Shing-Fung Lau, Yehong Xu, Xiaofang Zhou",
+    "venue": "IEEE BigData 2025",
+    "category": "Data",
+    "url": "https://doi.org/10.1109/BigData66926.2025.11401019"
+  },
+  {
+    "title": "Approximate Skyline Index for Constrained Shortest Pathfinding with Theoretical Guarantee",
+    "authors": "Ziyi Liu, Lei Li*, Mengxuan Zhang, Wen Hua, Xiaofang Zhou",
+    "venue": "ICDE 2024 · 4222–4235",
+    "category": "Data",
+    "url": "https://doi.org/10.1109/ICDE60146.2024.00322"
+  },
+  {
+    "title": "Ranking Region-Based OD-Betweenness Centrality in Road Networks",
+    "authors": "Zhixiao Zheng, Lei Li, Mengxuan Zhang, Wen Hua, Ziyi Liu",
+    "venue": "ICONIP 2024",
+    "category": "Data",
+    "url": "https://doi.org/10.1007/978-981-96-6591-4_1"
+  },
+  {
+    "title": "Multi-constraint shortest path using forest hop labeling",
+    "authors": "Ziyi Liu, Lei Li, Mengxuan Zhang, Wen Hua, Xiaofang Zhou",
+    "venue": "The VLDB Journal 32(3), 595–621 · 2023",
+    "category": "Data",
+    "url": "https://dl.acm.org/doi/abs/10.1007/s00778-022-00760-2"
+  },
+  {
+    "title": "FHL-Cube: Multi-Constraint Shortest Path Querying with Flexible Combination of Constraints",
+    "authors": "Ziyi Liu, Lei Li*, Mengxuan Zhang, Wen Hua, Xiaofang Zhou",
+    "venue": "PVLDB 15(11), 3112–3125 · 2022",
+    "category": "Data",
+    "url": "https://www.vldb.org/pvldb/vol15/p3112-liu.pdf"
+  },
+  {
+    "title": "Efficient constrained shortest path query answering with forest hop labeling",
+    "authors": "Ziyi Liu, Lei Li, Mengxuan Zhang, Wen Hua, Pingfu Chao, Xiaofang Zhou",
+    "venue": "ICDE 2021 · 1763–1774",
+    "category": "Data",
+    "url": "https://ieeexplore.ieee.org/document/9458815"
+  },
+  {
+    "title": "An Experimental Study on Exact Multi-constraint Shortest Path Finding",
+    "authors": "Xuanyi Zhang, Ziyi Liu, Mengxuan Zhang, Lei Li",
+    "venue": "ADC 2021 · 166–179",
+    "category": "Data",
+    "url": "https://doi.org/10.1007/978-3-030-69377-0_14"
+  },
+  {
+    "title": "Analysing online platform users’ attitudes toward internet of things",
+    "authors": "Ziyi Liu, Meng Zhang",
+    "venue": "PACIS 2018",
+    "category": "Data",
+    "url": "https://aisel.aisnet.org/pacis2018/192/"
+  }
+]
