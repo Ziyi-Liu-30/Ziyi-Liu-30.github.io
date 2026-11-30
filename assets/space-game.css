@@ -1,0 +1,99 @@
+.hero>div{position:relative}.hero h1{max-width:58%;font-size:85px}.hero .role{max-width:55%;min-height:95px}.hero .bio{margin-top:24px}.space-game{position:absolute;right:0;top:2px;width:410px;background:#101322;border:1px solid #4b526c;border-radius:9px;overflow:hidden;box-shadow:0 12px 50px #0004}.space-bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:linear-gradient(100deg,#182735,#2b203c);font:9px var(--mono);letter-spacing:2px;color:#b7c8e0}.space-bar strong{font-weight:400;margin-right:auto}.space-bar span{font-size:11px;color:#cdb8f8}.space-bar button{font:12px var(--mono);padding:0;border:0;background:transparent;color:#d3deef;border-radius:0;cursor:pointer}.space-stage{position:relative}.space-stage canvas{display:block;width:100%;aspect-ratio:2.1;outline-offset:-3px;touch-action:pan-y}.space-stage canvas.running{touch-action:none}.space-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#080d1966;gap:9px}.space-overlay strong{font:600 21px var(--mono);letter-spacing:3px;color:#e2e8fa;text-shadow:0 0 25px #c4aaff}.space-overlay span{font-size:11px;color:#b8c4d7}.space-overlay button{border:1px solid #a192c3;border-radius:3px;padding:7px 22px;background:linear-gradient(100deg,#304e64,#4e355f);font:11px var(--mono);color:#f0e7ff;cursor:pointer;margin-top:7px}.space-overlay[hidden]{display:none}.space-help{display:flex;justify-content:space-between;gap:8px;padding:9px 12px;font:8px/1.6 var(--mono);color:#8a9db6;background:#111823}@media(max-width:1050px){.space-game{width:340px}.hero h1{font-size:66px;max-width:52%}.hero .role{max-width:50%;min-height:105px}.space-help{font-size:7px}.space-overlay strong{font-size:18px}}@media(max-width:760px){.space-game{position:relative;width:100%;max-width:500px;top:auto;margin:24px 0}.hero h1{max-width:none;font-size:64px}.hero .role{max-width:none;min-height:0}.space-help{font-size:8px}}
+/* Open, panoramic game surface integrated into the page. */
+.space-game{width:520px;right:-8px;top:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
+.space-bar{background:none;padding:5px 20px 9px;font-size:8px;color:#8ca2bd}
+.space-stage{isolation:isolate}
+.space-stage canvas{aspect-ratio:2.8;width:100%;height:auto;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.space-stage:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#10132099,transparent 18%,transparent 80%,#101320aa);z-index:1}
+.space-overlay{z-index:2;background:transparent}
+.space-help{background:none;padding:10px 20px 0;color:#778ba6}
+.space-bar button:focus-visible{outline:1px solid #9cb9d6;outline-offset:3px}
+@media(min-width:1051px){.hero h1{font-size:78px;max-width:52%}.hero .role{max-width:49%;min-height:105px}}
+@media(max-width:1050px) and (min-width:761px){.space-game{width:390px;right:-5px}.hero h1{font-size:59px;max-width:48%}.hero .role{max-width:46%;min-height:115px}}
+@media(max-width:760px){.space-game{width:100%;max-width:600px;right:auto;top:auto;margin:24px 0}.space-stage canvas{aspect-ratio:2.8}.hero h1{max-width:none;font-size:64px}.hero .role{max-width:none;min-height:0}.space-help{padding-left:10px;padding-right:10px}.space-bar{padding-left:10px;padding-right:10px}}
+.space-records{display:flex;justify-content:space-between;gap:14px;padding:9px 20px 0;border-top:1px solid #53617c22}.space-records>span{display:flex;align-items:center;gap:9px}.space-records small{font:7px/1.8 var(--mono);letter-spacing:.5px;color:#8b9eb7}.space-records b{font:12px var(--mono);color:#b3d3ef}.space-run-score b{font-weight:400}.space-help{font-size:7px}.space-game{top:-5px}@media(max-width:760px){.space-records{padding-left:10px;padding-right:10px}.space-records small{font-size:7px}}
+.space-overlay strong{font-size:18px;letter-spacing:1.5px}.space-overlay span{font-size:10px;text-align:center;padding:0 18px}.space-bar strong{font-size:8px;letter-spacing:1.2px}@media(max-width:1050px){.space-overlay strong{font-size:15px}}@media(max-width:400px){.space-overlay strong{font-size:13px}.space-bar strong{font-size:7px}}
+/* Blend all four edges; indicate keyboard focus through the title, not a frame. */
+.space-game,.space-stage,.space-stage canvas{border:0!important;outline:none!important;box-shadow:none!important;border-radius:0!important;background:transparent}
+.space-stage canvas{mask-image:linear-gradient(90deg,transparent 0%,#000 7%,#000 93%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 9%,#000 88%,transparent 100%);mask-composite:intersect;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 7%,#000 93%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 9%,#000 88%,transparent 100%);-webkit-mask-composite:source-in}
+.space-stage:after{display:none}
+.space-records{border:0}
+.space-game:focus-within .space-bar strong{color:#d9eaff;text-shadow:0 0 10px #9dc9f755}
+/* Slightly inset the homepage game from the right edge. */
+@media(min-width:1051px){.hero .space-game{right:28px}}
+@media(min-width:761px) and (max-width:1050px){.hero .space-game{right:18px}}
+.space-game[hidden],.blackhole-launcher[hidden]{display:none!important}
+.blackhole-launcher{position:absolute;right:60px;top:-25px;width:350px;height:260px;display:grid;place-items:center}
+.blackhole-button{position:relative;display:block;width:100%;height:100%;padding:0;border:0;border-radius:0;background:transparent;color:#aebdd8;cursor:pointer;overflow:visible}
+.blackhole-button:hover{background:transparent;color:#e2edff}
+.blackhole-button:focus-visible{outline:1px dashed #8c9dc0;outline-offset:8px;border-radius:50%}
+.blackhole-visual{position:absolute;inset:5px 0 30px;display:block;perspective:600px;transition:transform .7s}
+.blackhole-button:hover .blackhole-visual{transform:scale(1.07)}
+.bh-halo{position:absolute;width:230px;height:230px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,transparent 25%,#607ac214 31%,#a6a4ed1a 37%,#a27ae70b 47%,transparent 68%);filter:blur(9px)}
+.bh-core{position:absolute;width:96px;height:96px;left:50%;top:50%;transform:translate(-50%,-50%);background:#020309;border-radius:50%;box-shadow:0 0 2px 2px #d4c9ff,0 0 9px 3px #b7a3f888,0 0 28px 9px #7d80c03b;z-index:3}
+.bh-ring{position:absolute;left:50%;top:50%;width:280px;height:280px;margin:-140px 0 0 -140px;border-radius:50%;background:repeating-conic-gradient(from 0deg,#c6c5ffcc 0deg,#9b85dd66 22deg,#e5d4ffdd 50deg,#5d83b980 80deg,#c6c5ffcc 120deg);mask-image:radial-gradient(circle,transparent 42%,#000 45%,#000 47%,transparent 49%,#000 50%,#000 51%,transparent 53%,#000 54%,transparent 57%);-webkit-mask-image:radial-gradient(circle,transparent 42%,#000 45%,#000 47%,transparent 49%,#000 50%,#000 51%,transparent 53%,#000 54%,transparent 57%);filter:drop-shadow(0 0 7px #ae92d9);animation:accretionSpin 20s linear infinite}
+.bh-ring-back{z-index:2;transform:rotate(-18deg) rotateX(70deg)}
+.bh-ring-front{z-index:4;clip-path:inset(50% 0 0 0);transform:rotate(-18deg) rotateX(70deg)}
+@keyframes accretionSpin{from{transform:rotate(-18deg) rotateX(70deg) rotateZ(0deg)}to{transform:rotate(-18deg) rotateX(70deg) rotateZ(360deg)}}
+.bh-photon{position:absolute;left:50%;top:50%;width:111px;height:111px;margin:-55.5px;border:1px solid #b4b8f65e;border-radius:50%;box-shadow:inset 0 0 5px #a4a4ed44,0 0 7px #d5b6ff22;z-index:2}
+.blackhole-caption{position:absolute;bottom:9px;left:0;right:0;font:8px var(--mono);letter-spacing:2.5px;color:#7f91ad;transition:color .3s}.blackhole-caption>span{display:inline-block;margin-left:7px;color:#c3b7e9}.blackhole-button:hover .blackhole-caption{color:#c6d5ee}
+.space-bar .game-collapse{order:5;font-size:19px;line-height:1;margin-left:2px;color:#aabbd1;padding:0 3px}
+@media(min-width:1051px){.hero .role{min-height:70px}}
+@media(max-width:1050px) and (min-width:761px){.blackhole-launcher{right:20px;width:310px;top:-30px}.hero .role{min-height:100px}}
+@media(max-width:760px){.blackhole-launcher{position:relative;top:auto;right:auto;width:100%;height:225px;margin:0 auto 15px;max-width:380px}.blackhole-visual{inset:0 0 20px}.blackhole-caption{bottom:0}.hero .role{min-height:0}}
+@media(prefers-reduced-motion:reduce){.bh-ring{animation:none}.blackhole-visual{transition:none}}
+/* A tear in the page reveals a separate cosmic layer underneath. */
+.cosmic-rift{right:40px;top:-13px;width:390px;height:235px}
+.cosmic-rift .blackhole-button{isolation:isolate;transform:rotate(-7deg);transition:transform .6s;background:none}
+.cosmic-rift .blackhole-button:hover{transform:rotate(-7deg) scale(1.025);background:none}
+.cosmic-rift .blackhole-button:focus-visible{outline:1px dashed #acc7e6;outline-offset:6px;border-radius:0}
+.rift-window,.rift-edge,.rift-shadow{position:absolute;inset:17px 7px 20px;display:block;clip-path:polygon(2% 57%,9% 44%,14% 41%,19% 28%,27% 30%,34% 16%,43% 20%,51% 10%,57% 16%,67% 11%,70% 19%,80% 20%,84% 32%,93% 35%,88% 43%,98% 51%,91% 57%,94% 67%,84% 66%,79% 80%,69% 76%,60% 91%,51% 83%,43% 90%,36% 78%,27% 82%,24% 72%,14% 75%,16% 66%,6% 68%,10% 60%)}
+.rift-shadow{inset:10px 0 13px;background:#03050c;filter:blur(8px);transform:translate(3px,8px) scale(1.025);z-index:0}
+.rift-edge{background:linear-gradient(140deg,#66738c,#243047 20%,#9bb5d7 32%,#26314b 44%,#080b17 60%,#64789b 78%,#151e30);transform:scale(1.028);z-index:1}
+.rift-window{background:#030713;box-shadow:inset 0 0 35px #000;z-index:2;overflow:hidden}
+.rift-window:after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 45px 14px #02030bbb;background:linear-gradient(160deg,#0008,transparent 30%,transparent 65%,#000a);pointer-events:none}
+.rift-nebula{position:absolute;inset:-55%;background:radial-gradient(ellipse at 62% 45%,#6a408278,transparent 25%),radial-gradient(ellipse at 39% 56%,#226f9866,transparent 27%),radial-gradient(ellipse at 55% 52%,#bd7a9826,transparent 37%);transform:rotate(-20deg);animation:riftNebula 32s ease-in-out infinite alternate}
+.rift-stars{position:absolute;inset:-30%;background-image:radial-gradient(circle at 16% 25%,#d8ecff 0 .8px,transparent 1.4px),radial-gradient(circle at 74% 70%,#c5b8ef 0 1px,transparent 1.7px),radial-gradient(circle at 43% 46%,#f4e4ff 0 .6px,transparent 1.2px);background-size:71px 63px,117px 91px,49px 83px;animation:riftStarDrift 45s linear infinite}
+.rift-stars-far{opacity:.4;transform:scale(.8);animation-duration:75s;background-size:43px 71px,93px 67px,61px 49px}
+.rift-planet{position:absolute;width:84px;height:84px;left:54%;top:27%;border-radius:50%;background:radial-gradient(circle at 28% 25%,#b6c4d2 0,#7285a7 20%,#4a496f 47%,#11162c 76%,#030712 95%);box-shadow:-3px -2px 8px #b1c9ff55,10px 8px 18px #0009;transform:rotate(-23deg)}
+.rift-planet:before{content:'';position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 7px,#d1b9d617 8px 10px,transparent 12px 18px);mask-image:radial-gradient(circle at 30% 30%,#000,transparent 70%);-webkit-mask-image:radial-gradient(circle at 30% 30%,#000,transparent 70%)}
+.rift-moon{position:absolute;width:17px;height:17px;left:32%;top:60%;border-radius:50%;background:radial-gradient(circle at 25% 25%,#8fa6bd,#26374b 55%,#050b18 85%);box-shadow:-1px -1px 3px #c3d9ff22}
+.rift-glint{position:absolute;width:3px;height:3px;background:#edf5ff;left:28%;top:35%;box-shadow:0 0 7px 2px #99cbff99}
+.rift-glint:before,.rift-glint:after{content:'';position:absolute;background:linear-gradient(90deg,transparent,#c5dfffaa,transparent);width:20px;height:1px;left:-9px;top:1px}.rift-glint:after{transform:rotate(90deg)}
+.rift-flap{display:block;position:absolute;z-index:3;pointer-events:none;background:linear-gradient(120deg,#31384a,#111624 60%,#080b16);filter:drop-shadow(2px 4px 4px #0009)}
+.rift-flap-one{left:21%;top:21%;width:45px;height:33px;clip-path:polygon(0 90%,62% 0,100% 100%);transform:rotate(-12deg)}
+.rift-flap-two{right:20%;bottom:19%;width:38px;height:23px;clip-path:polygon(0 0,100% 15%,35% 100%);transform:rotate(6deg)}
+@keyframes riftStarDrift{from{translate:0 0}to{translate:35px -18px}}
+@keyframes riftNebula{from{transform:rotate(-20deg) translateX(-8px)}to{transform:rotate(-12deg) translateX(14px)}}
+.cosmic-rift .blackhole-button:hover .rift-edge{filter:brightness(1.3)}
+@media(max-width:1050px) and (min-width:761px){.cosmic-rift{right:5px;top:-12px;width:330px;height:225px}}
+@media(max-width:760px){.cosmic-rift{position:relative;right:auto;top:auto;width:min(100%,390px);height:220px;margin:8px auto 20px}}
+@media(prefers-reduced-motion:reduce){.rift-stars,.rift-nebula{animation:none}.cosmic-rift .blackhole-button{transition:none}}
+/* Fine torn-paper edge and a plain black interior. */
+.paper-rift{width:410px;height:245px;top:-18px;right:30px}
+.paper-rift .blackhole-button,.paper-rift .blackhole-button:hover{transform:none;background:none}
+.paper-tear-svg{display:block;width:100%;height:100%;overflow:visible;transition:filter .4s}
+.paper-rift .blackhole-button:hover .paper-tear-svg{filter:brightness(1.12)}
+.paper-rift .blackhole-button:focus-visible{outline:1px dashed #8b9cae;border-radius:0}
+@media(max-width:1050px) and (min-width:761px){.paper-rift{width:340px;height:230px;right:3px;top:-15px}}
+@media(max-width:760px){.paper-rift{position:relative;width:min(100%,410px);height:230px;top:auto;right:auto;margin:0 auto 15px}}
+@media(prefers-reduced-motion:reduce){.paper-tear-svg{transition:none}}
+/* Smaller hidden entrance. */
+.paper-rift{width:300px;height:185px;right:75px;top:2px}
+@media(max-width:1050px) and (min-width:761px){.paper-rift{width:265px;height:180px;right:30px;top:0}}
+@media(max-width:760px){.paper-rift{width:min(80%,300px);height:175px;right:auto;top:auto;margin:0 auto 12px}}
+.paper-rift{width:245px;height:155px;right:95px;top:12px}
+.paper-tear-svg .rift-star{filter:drop-shadow(0 0 1.8px #fff) drop-shadow(0 0 3px #d7e8ff99)}
+@media(max-width:1050px) and (min-width:761px){.paper-rift{width:225px;height:155px;right:45px;top:10px}}
+@media(max-width:760px){.paper-rift{width:min(70%,245px);height:145px;right:auto;top:auto;margin:0 auto 12px}}
+/* Keep the hidden entrance beside the name; omit it on narrow screens. */
+@media(min-width:901px){
+ .hero .paper-rift{position:absolute;left:auto;right:clamp(24px,7vw,95px);top:4px;width:clamp(180px,20vw,245px);height:clamp(120px,13vw,155px);margin:0}
+ .hero h1{max-width:calc(100% - 320px)}
+}
+@media(max-width:900px){
+ .hero .paper-rift{display:none!important}
+ .hero .space-game{display:none!important}
+ .hero h1{max-width:none}
+ .hero .role{max-width:none;min-height:0}
+}
